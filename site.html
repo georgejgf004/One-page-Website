@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+    body {
+        margin: 0;
+    }
+
+    html {
+        box-sizing: border-box;
+    }
+
+    *, *:before, *:after {
+        box-sizing: inherit;
+    }
+
+    .column {
+        float: left;
+        width: 33.3%;
+        margin-bottom: 16px;
+        padding: 0 8px;
+    }
+
+    .card {
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+        margin: 8px;
+    }
+
+    .about-section {
+        padding: 50px;
+        text-align: center;
+        background-color: #474e5d;
+        color: white;
+    }
+
+    .container{
+    }
+
+    .container::after, .row::after {
+        content: "";
+        clear: both;
+        display: table;
+    }
+
+    .title {
+        color: grey;
+    }
+
+    .button {
+        border: none;
+        outline: 0;
+        display: inline-block;
+        padding: 8px;
+        color: white;
+        background-color: #000;
+        text-align: center;
+        cursor: pointer;
+        width: 100%;
+    }
+
+    .button:hover {
+    background-color: #555;
+    }
+
+    @media screen and (max-width: 650px) {
+    .column {
+            width: 100%;
+            display: block;
+        }
+    }
+    </style>
+    </head>
+    <body>
+        <div class="about-section">
+            <h1>About</h1>
+            <p>94% of pet owners say their animal pal makes them smile more than once a day.</p>
+            <p>The American Veterinary Dental Society states that 80% of Dogs and 70% of cats show signs of oral disease by age 3.</p>
+        </div>
+        <h2 style="text-align:center">Animals</h2>
+        <div class="row">
+            <div class="column">
+                <div class="card">
+                    <img src="Panda.jpg" alt="panda" style="width:100%">
+                    <div class="container">
+                        <h2>Giant panda</h2>
+                        <p class="title">AILURUS FULGNES</p>
+                        <p>The giant panda has a body shape typical of bears. It has black fur on its ears, limbs, shoulders and around the eyes.</p>
+                        <p><button class="button">More info</button></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="column">
+            <div class="card">
+            <img src="Pegasus.avif" alt="horse" style="width:100%">
+            <div class="container">
+                <h2>Pegasus</h2>
+                <p class="title">WINGED HOURSE</p>
+                <p>Pegasus is a mythical winged horse from Greek mythology, not a real animal.</p>
+                <p><button class="button">More info</button></p>
+            </div>
+            </div>
+        </div>
+        
+        <div class="column">
+            <div class="card">
+            <img src="Fox.avif" alt="fox" style="width:100%">
+            <div class="container">
+                <h2>Fox</h2>
+                <p class="title">VIXEN</p>
+                <p>Male foxes are known as dogs, tods, or reynards; females as vixens; and young as cubs, pups, or kits, though the last term is not to be confused with the kit fox, a distinct species.</p>
+                <p><button class="button">More info</button></p>
+            </div>
+        </div>
+    </div>
+        </div>
+
+    </body>
+</html>
